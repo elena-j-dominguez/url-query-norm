@@ -1,0 +1,1 @@
+Normalizes URL query strings piped from the clipboard by sorting parameters lexicographically and writing plain, colorless CSV output.
